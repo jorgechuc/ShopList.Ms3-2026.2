@@ -19,24 +19,24 @@ namespace ShopList.Maui.ViewModels
 
         private void LoadItems()
         {
-            Items.Add(new ShopListItem
-            {
-                Nombre = "Leche",
-                Cantidad = 2,
-                Comprado = false
-            });
-            Items.Add(new ShopListItem
-            {
-                Nombre = "Pan",
-                Cantidad = 1,
-                Comprado = true
-            });
-            Items.Add(new ShopListItem
-            {
-                Nombre = "Harina",
-                Cantidad = 3,
-                Comprado = false
-            });
+            //Items.Add(new ShopListItem
+            //{
+            //    Nombre = "Leche",
+            //    Cantidad = 2,
+            //    Comprado = false
+            //});
+            //Items.Add(new ShopListItem
+            //{
+            //    Nombre = "Pan",
+            //    Cantidad = 1,
+            //    Comprado = true
+            //});
+            //Items.Add(new ShopListItem
+            //{
+            //    Nombre = "Harina",
+            //    Cantidad = 3,
+            //    Comprado = false
+            //});
 
         }
 
